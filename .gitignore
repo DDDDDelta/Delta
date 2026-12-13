@@ -1,3 +1,6 @@
-/target
+/_build/
+/_opam/
+*.o
 a.out
+a.exe
 /.vscode

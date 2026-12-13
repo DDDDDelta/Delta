@@ -1,0 +1,3 @@
+(library
+ (name delta_sema)
+ (libraries base delta_core))

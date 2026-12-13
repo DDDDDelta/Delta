@@ -1,0 +1,19 @@
+opam-version: "2.0"
+version: "0.1.0"
+synopsis: "DeltaLang compiler"
+maintainer: "DDDDDelta"
+authors: "DDDDDelta"
+license: "GPL-3.0-only"
+homepage: "https://github.com/DDDDDelta/Delta"
+bug-reports: "https://github.com/DDDDDelta/Delta/issues"
+dev-repo: "git+https://github.com/DDDDDelta/Delta.git"
+depends: [
+  "ocaml" {>= "4.14"}
+  "dune" {>= "3.14"}
+  "dune-build-info" {>= "3.14"}
+  "dune-configurator" {>= "3.14"}
+  "base" {>= "v0.17"}
+  "stdio" {>= "v0.17"}
+  "cmdliner" {>= "1.3"}
+]
+build: [["dune" "build" "-p" name "-j" jobs]]

@@ -1,0 +1,13 @@
+lib: [
+  "_build/install/default/lib/deltac/META"
+  "_build/install/default/lib/deltac/dune-package"
+  "_build/install/default/lib/deltac/opam"
+]
+bin: [
+  "_build/install/default/bin/deltac.exe"
+]
+doc: [
+  "_build/install/default/doc/deltac/LICENSE"
+  "_build/install/default/doc/deltac/LLVM-LICENSE.TXT"
+  "_build/install/default/doc/deltac/README.md"
+]

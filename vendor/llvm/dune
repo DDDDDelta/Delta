@@ -1,0 +1,25 @@
+(library
+ (name llvm_bindings)
+ (wrapped false)
+ (modes native)
+ (flags
+  (:standard -w -32-34-37-50))
+ (foreign_stubs
+  (language c)
+  (names llvm_ocaml analysis_ocaml target_ocaml all_backends_ocaml)
+  (flags
+   :standard
+   (:include llvm_c_flags.sexp)))
+ (c_library_flags
+  (:include llvm_link_flags.sexp)))
+
+(rule
+ (targets llvm_c_flags.sexp llvm_link_flags.sexp)
+ (action
+  (run %{exe:../../config/discover.exe} -llvm-config %{env:LLVM_CONFIG=})))
+
+(install
+ (section doc)
+ (package deltac)
+ (files
+  (LICENSE.TXT as LLVM-LICENSE.TXT)))

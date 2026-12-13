@@ -1,0 +1,3 @@
+(library
+ (name delta_codegen)
+ (libraries base stdio llvm_bindings))
