@@ -1,1 +1,7 @@
 (vendored_dirs vendor)
+
+(install
+ (section doc)
+ (package deltac)
+ (files
+  (vendor/llvm/LICENSE.TXT as LLVM-LICENSE.TXT)))

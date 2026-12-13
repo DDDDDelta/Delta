@@ -1,3 +1,9 @@
 (test
  (name test_infrastructure)
- (libraries delta_core delta_sema delta_codegen delta_driver llvm_bindings unix))
+ (libraries
+  delta_core
+  delta_sema
+  delta_codegen
+  delta_driver
+  llvm_bindings
+  unix))

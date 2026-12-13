@@ -16,7 +16,7 @@ val with_compiled_module :
   generate:(Llvm.llcontext -> Llvm.llmodule -> unit) ->
   ((string -> unit) -> 'a) ->
   ('a, error) Result.t
-(** [generate context llmodule] populates a module configured for {!host_triple}.
-    After optional IR printing and verification, [k emit_object] can write a
-    relocatable object with [emit_object path]. The context, module and emitter
-    are valid only within this call. *)
+(** [generate context llmodule] populates a module configured for
+    {!host_triple}. After optional IR printing and verification, [k emit_object]
+    can write a relocatable object with [emit_object path]. The context, module
+    and emitter are valid only within this call. *)

@@ -24,6 +24,18 @@ pending, so `deltac` currently provides help and version information only.
 The tests exercise lexical scopes and diagnostics, then generate LLVM IR
 directly to check verification, object emission and temporary file cleanup.
 
+### Get the source
+
+Clone Delta with its pinned [LLVM OCaml bindings](https://github.com/DDDDDelta/llvm-ocaml-bindings).
+
+```sh
+git clone --recurse-submodules https://github.com/DDDDDelta/Delta.git
+cd Delta
+```
+
+For an existing checkout, run `git submodule update --init --recursive`
+after pulling changes to the submodule revision.
+
 ### Prerequisites
 
 * **OCaml 4.14 or later**, with [opam](https://opam.ocaml.org/doc/Install.html) and Dune 3.14+
@@ -38,7 +50,9 @@ Install native opam and set up an OCaml switch using the [OCaml on Windows guide
 pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-llvm
 ```
 
-Check that `llvm-config --version` reports LLVM 22. Dune uses `config/discover.ml` (`dune-configurator`) to build the upstream OCaml bindings in `vendor/llvm` against this LLVM installation.
+Check that `llvm-config --version` reports LLVM 22. The build script in
+`vendor/llvm/config/discover.ml` uses this installation to build the bindings.
+Set `LLVM_CONFIG` to select a specific `llvm-config` executable.
 
 From the project directory in PowerShell, use `opam exec` to run Dune in the switch environment:
 

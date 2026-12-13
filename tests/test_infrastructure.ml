@@ -25,8 +25,8 @@ let test_object_emission () =
         path)
   in
   match
-    Target.with_compiled_module ~source:"test" ~emit_llvm:false ~verify_llvm:true
-      ~generate emit
+    Target.with_compiled_module ~source:"test" ~emit_llvm:false
+      ~verify_llvm:true ~generate emit
   with
   | Ok path -> assert (not (Sys.file_exists path))
   | Error (Target.Verification_failed msg | Target.Emission_failed msg) ->
